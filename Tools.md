@@ -8,10 +8,10 @@ libevtx comes with several tools:
 evtxinfo 20121019
 
 Windows Event Viewer Log (EVTX) information:
-	Version				: 3.1
-	Number of records		: 20568
-	Number of recovered records	: 0
-	Log type			: Application
+        Version                         : 3.1
+        Number of records               : 20568
+        Number of recovered records     : 0
+        Log type                        : Application
 ```
 
 ## evtexport
