@@ -2,14 +2,12 @@ libevtx is a library to access the Windows XML Event Log (EVTX) format.
 
 Project information:
 
+
 * Status: alpha
 * Licence: LGPLv3+
 
-Work in progress:
-
-* Python 3 support
-
 Planned:
+
 
 * Multi-threading support
 
