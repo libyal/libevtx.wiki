@@ -13,5 +13,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libevtx/wiki/Building)
 * [Downloads](https://github.com/libyal/libevtx/releases)
-* [Documentation](https://github.com/libyal/libevtx/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libevtx/tree/main/documentation)
 
